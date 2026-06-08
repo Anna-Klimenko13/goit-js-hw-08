@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery HW 08</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.css"
+    />
+    <style>
+      /* Минимальные стили для галереи (Flexbox) */
+      body {
+        margin: 0;
+        padding: 24px;
+        background-color: #f4f4f4;
+      }
+      .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        justify-content: center;
+      }
+      .gallery-item {
+        width: calc((100% - 48px) / 3); /* 3 картинки в ряд */
+        min-width: 300px;
+      }
+      .gallery-image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      .gallery-image:hover {
+        transform: scale(1.04);
+        cursor: zoom-in;
+      }
+    </style>
+  </head>
+  <body>
+    <ul class="gallery"></ul>
+
+    <script src="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.js"></script>
+    <script src="./js/gallery.js" type="module"></script>
+  </body>
+</html>
